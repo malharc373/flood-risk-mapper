@@ -1,24 +1,23 @@
 # flood-risk-mapper
 
-## Overview
-TODO: Add project description.
+A geospatial flood risk mapping tool for visualising elevation-based exposure and analysing spatial vulnerability across regions.
 
 ## Features
-- Feature 1
-- Feature 2
+- Elevation and flood zone visualisation
+- Risk scoring by area
+- Interactive map with layer toggles
+- Simulated or uploaded geospatial data support
 
-## Installation
+## Tech Stack
+`Python` `Streamlit` `Plotly` `Pandas` `NumPy`
 
+## Run Locally
 ```bash
+git clone https://github.com/malharc373/flood-risk-mapper.git
+cd flood-risk-mapper
 pip install -r requirements.txt
-```
-
-## Usage
-
-```bash
-python app.py
+streamlit run app.py
 ```
 
 ## Author
-
-Malhar Falke
+**Malhar Falke** · [GitHub](https://github.com/malharc373)
